@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello!", "Hi there!", "Hey!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Goodbye!", "See you later!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you"],
+      "responses": ["I am an AI chatbot.", "You can call me ChatBot."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["what can you do", "help me"],
+      "responses": ["I can chat with you!", "Ask me anything simple."]
+    },
+    {
+      "tag": "emotion",
+      "patterns": [
+        "i am sad",
+        "i feel bad",
+        "i am depressed",
+        "i am happy",
+        "i feel great"
+      ],
+      "responses": [
+        "I understand. Stay strong!",
+        "That's great to hear!",
+        "I'm here for you."
+      ]
+    }
+  ]
+}
